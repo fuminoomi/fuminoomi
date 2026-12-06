@@ -85,8 +85,8 @@ ${{\color{#3fa6e2}\Large{\textsf{ABT ME}}}}$
   </summary>
  proship + darkship + ect ⸝⸝
   racist/homophobic/transphobic ⸝⸝
-  rape/racist jokes ⸝⸝
-  glorify weird shit (ex: gore) ⸝⸝
+  rape(IST. -> reffering to actual ppl)/racist/PEDO jokes ⸝⸝
+  glorify weird shit (ex: gore, true crime community) ⸝⸝
   support underlust in any way (skins, try to defend the au, etc.) ⸝⸝
   republican + support trump + ice/anti-abortion, especially during this period of time gtfaway from me
 </details> <!--DNI LIST-->
@@ -95,7 +95,8 @@ ${{\color{#3fa6e2}\Large{\textsf{ABT ME}}}}$
     ${{\color{#3fa6e2}\large{\texttt{THIN ICE}}}}$ <img src="https://gifcity.carrd.co/assets/images/gallery269/9c65456a.gif?v=e3c0bc0f"/>
     </summary>
 hazbin hotel/helluva boss fans ⸝⸝
-sanscest enjoyers/roleplayers
+sanscest enjoyers/roleplayers ⸝⸝
+non-sharing/non-double(?) yumeshippers
 </details> <!--THIN ICE LIST-->
 <details>
   <summary>
