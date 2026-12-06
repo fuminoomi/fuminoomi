@@ -94,7 +94,7 @@ ${{\color{#3fa6e2}\Large{\textsf{ABT ME}}}}$
   <summary>
     ${{\color{#3fa6e2}\large{\texttt{THIN ICE}}}}$ <img src="https://gifcity.carrd.co/assets/images/gallery269/9c65456a.gif?v=e3c0bc0f"/>
     </summary>
-hazbin hotel fans (AS LONG AS YOU DON'T SUPPORT VALENTINO OR VIVZIE) ⸝⸝
+hazbin hotel/helluva boss fans ⸝⸝
 sanscest enjoyers/roleplayers
 </details> <!--THIN ICE LIST-->
 <details>
@@ -103,7 +103,7 @@ sanscest enjoyers/roleplayers
   </summary>
 under 16 ⸝⸝
 have bad history with a friend of mine ⸝⸝
-associate with a bad person/someone i dont like ⸝⸝
+associate with someone i dont like ⸝⸝
 i am not always online ⸝⸝
 i have bad memory ⸝⸝
 do not vent to me , i get awkward + i dont know how to comfort ;-;
