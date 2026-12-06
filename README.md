@@ -88,7 +88,7 @@ ${{\color{#3fa6e2}\Large{\textsf{ABT ME}}}}$
   rape/racist jokes ⸝⸝
   glorify weird shit (ex: gore) ⸝⸝
   support underlust in any way (skins, try to defend the au, etc.) ⸝⸝
-  MAGA
+  republican + support trump + ice/anti-abortion, especially during this period of time gtfaway from me
 </details> <!--DNI LIST-->
 <details>
   <summary>
