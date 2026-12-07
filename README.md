@@ -14,23 +14,29 @@ ${{\color{limegreen}\Large{\textsf{best viewed on dark mode !!}}}}$
   <a href="https://en.pronouns.page/@fuminoomi">pronouns pg</a> ⟡
   <a href="https://ladybug.atabook.org/">atabook</a> ⟡
   <a href="https://guns.lol/fuminoomi">guns.lol</a> ⟡
-  <a href="https://listography.com/fuminoomi">listography</a>
+  <a href="https://listography.com/fuminoomi">listography</a> ⟡
+  <a href="https://passportdex.com/fuminoomi">passport</a>
 </div>
 ‎
 <!-- PONYTOWN AWARDS-->
-<p align="center">
-  <a href="https://github.com/pt-walk-of-fame">pt-walk-of-fame</a>
-  ⠀<a href="https://github.com/ponytownyumeshippers">ponytownyumeshippers</a>
-  ⠀<a href="https://github.com/pt-hall-of-media">pt-hall-of-media</a>
-  ⠀<a href="https://github.com/pt-fashion">pt-fashion</a>
-  ‎ ‎ <a href="https://github.com/title-town">title-town</a>
-    ‎ ‎ <a href="https://github.com/pt-medals2">pt-medals2</a>
-      ‎ ‎ <a href="https://github.com/pt-of-awesomeness">pt-of-awesomeness</a>
-        ‎ ‎ <a href="https://github.com/ponychievements">ponychievements</a>
-          ‎ ‎ <a href="https://github.com/fans-town">fans-town</a>
-            ‎ ‎ <a href="https://github.com/ponytowncosplayers">ponytowncosplayers</a>
+<div align= "center"/>
+  <details>
+  <summary>
+awards <img src="https://gifcity.carrd.co/assets/images/gallery251/c58399de.gif?v=3fc8f5cd" width="30"/>
+  </summary>
+<a href="https://github.com/pt-walk-of-fame">pt-walk-of-fame</a>
+<a href="https://github.com/ponytownyumeshippers">ponytownyumeshippers</a>
+<a href="https://github.com/pt-hall-of-media">pt-hall-of-media</a>
+<a href="https://github.com/pt-fashion">pt-fashion</a>
+‎<a href="https://github.com/title-town">title-town</a>
+‎<a href="https://github.com/pt-medals2">pt-medals2</a>
+‎<a href="https://github.com/pt-of-awesomeness">pt-of-awesomeness</a>
+‎<a href="https://github.com/ponychievements">ponychievements</a>
+‎<a href="https://github.com/fans-town">fans-town</a>
+‎<a href="https://github.com/ponytowncosplayers">ponytowncosplayers</a>
   ★
-</p>
+  </details>
+</div>
 
 <img src="https://64.media.tumblr.com/6a5ce0a969c715499234b7ddd100255c/90123053d4043f10-52/s2048x3072/db975be1a37f858f75865e27cc304935db41113a.pnj"/>
 
